@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Wedding Invitation</title></head>
+<body style="margin:0;padding:0;background:#fdf8f0;font-family:Georgia,serif;">
+  <div style="max-width:620px;margin:0 auto;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,0.1);">
+    <div style="background:linear-gradient(135deg,#e11d48 0%,#f59e0b 100%);padding:50px 40px;text-align:center;">
+      <div style="font-size:56px;">💍</div>
+      <h1 style="color:#fff;font-size:32px;margin:16px 0 8px;font-style:italic;letter-spacing:2px;">You're Invited!</h1>
+      <p style="color:rgba(255,255,255,0.9);font-size:18px;margin:0;">{{groomName}} &amp; {{brideName}}</p>
+    </div>
+    <div style="padding:48px 40px;text-align:center;">
+      <p style="font-size:20px;color:#333;margin-bottom:8px;">Dear <strong>{{guestName}}</strong>,</p>
+      <p style="color:#666;font-size:16px;line-height:1.8;margin:16px 0;">We joyfully request the pleasure of your company at the celebration of our marriage.</p>
+      <div style="border:2px solid #e11d48;border-radius:12px;padding:28px;margin:32px 0;background:#fdf2f5;">
+        <p style="font-size:22px;font-weight:bold;color:#e11d48;margin:0 0 8px;">{{weddingTitle}}</p>
+        <p style="color:#555;font-size:15px;margin:6px 0;">📅 <strong>{{weddingDate}}</strong></p>
+        {{#if venue}}<p style="color:#555;font-size:15px;margin:6px 0;">📍 <strong>{{venue}}</strong></p>{{/if}}
+        {{#if time}}<p style="color:#555;font-size:15px;margin:6px 0;">⏰ <strong>{{time}}</strong></p>{{/if}}
+      </div>
+      {{#if rsvpUrl}}
+      <p style="color:#555;font-size:15px;">Please let us know if you can make it:</p>
+      <div style="margin:20px 0;">
+        <a href="{{rsvpUrl}}" style="background:linear-gradient(135deg,#e11d48,#7c3aed);color:#fff;text-decoration:none;padding:16px 48px;border-radius:50px;font-size:17px;font-weight:bold;display:inline-block;letter-spacing:1px;">RSVP Now</a>
+      </div>
+      <p style="color:#999;font-size:13px;">Click the button above or visit: <a href="{{rsvpUrl}}" style="color:#e11d48;">{{rsvpUrl}}</a></p>
+      {{/if}}
+    </div>
+    <div style="background:#fdf8f0;text-align:center;padding:24px;border-top:1px solid #f0e8e0;">
+      <p style="color:#999;font-size:12px;">Sent via 💍 WedPerfect</p>
+    </div>
+  </div>
+</body>
+</html>

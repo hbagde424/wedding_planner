@@ -1,0 +1,25 @@
+.auth-form-wrap { width: 100%; display: flex; flex-direction: column; gap: 20px; }
+.auth-form-header { text-align: center; }
+.auth-form-header h2 { font-size: 1.8rem; margin-bottom: 6px; }
+.auth-form-header p { color: var(--text-muted); font-size: 0.9rem; }
+.auth-form { display: flex; flex-direction: column; }
+.input-icon-wrap { position: relative; display: flex; align-items: center; }
+.input-icon { position: absolute; left: 14px; color: var(--text-muted); font-size: 1rem; z-index: 1; }
+.input-icon-right { position: absolute; right: 14px; color: var(--text-muted); font-size: 1rem; background: none; border: none; cursor: pointer; transition: var(--transition); }
+.input-icon-right:hover { color: var(--text-primary); }
+.input-with-icon { padding-left: 40px !important; }
+.input-with-icon-right { padding-right: 40px !important; }
+.auth-form-extras { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.checkbox-label { display: flex; align-items: center; gap: 8px; font-size: 0.875rem; cursor: pointer; color: var(--text-secondary); }
+.checkbox-label input { accent-color: var(--primary); width: 16px; height: 16px; }
+.auth-link { color: var(--primary); font-weight: 600; font-size: 0.875rem; }
+.auth-link:hover { text-decoration: underline; }
+.auth-switch { text-align: center; color: var(--text-muted); font-size: 0.875rem; }
+.auth-switch .auth-link { font-size: 0.875rem; }
+.role-selector { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px; }
+.role-option { border: 2px solid var(--border); border-radius: var(--radius-md); padding: 16px 12px; text-align: center; cursor: pointer; transition: var(--transition); }
+.role-option.selected { border-color: var(--primary); background: rgba(225,29,72,0.08); }
+.role-option input { display: none; }
+.role-option-icon { font-size: 1.8rem; margin-bottom: 6px; }
+.role-option-label { font-weight: 600; font-size: 0.875rem; }
+.role-option-sub { color: var(--text-muted); font-size: 0.75rem; margin-top: 2px; }

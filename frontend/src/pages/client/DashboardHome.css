@@ -1,0 +1,41 @@
+.client-dashboard { display: flex; flex-direction: column; gap: 24px; }
+.dash-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.dash-header h1 { font-size: 1.75rem; }
+.dash-empty { text-align: center; padding: 60px 32px; }
+.dash-empty__inner { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.dash-empty__inner h2 { font-size: 1.5rem; }
+.dash-empty__inner p { color: var(--text-muted); max-width: 420px; }
+.countdown-banner {
+  background: var(--gradient-primary); border-radius: var(--radius-xl);
+  padding: 24px 32px; display: flex; align-items: center; justify-content: space-between;
+  color: white; box-shadow: var(--shadow-glow);
+}
+.countdown-banner__left { display: flex; align-items: center; gap: 16px; }
+.countdown-icon { font-size: 2rem; animation: float 3s ease-in-out infinite; }
+.countdown-banner__left h2 { color: white; font-size: 1.4rem; }
+.countdown-banner__left p { color: rgba(255,255,255,0.8); font-size: 0.875rem; }
+.countdown-banner__right { text-align: center; }
+.countdown-number span { font-size: 3rem; font-weight: 900; line-height: 1; }
+.countdown-number p { font-size: 0.8rem; opacity: 0.8; }
+.dash-stats { margin: 0; }
+.budget-progress-wrap { display: flex; flex-direction: column; }
+.task-list { display: flex; flex-direction: column; gap: 8px; }
+.task-item { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--border); }
+.task-item:last-child { border-bottom: none; }
+.task-priority { width: 4px; height: 36px; border-radius: 2px; flex-shrink: 0; }
+.task-priority.high { background: var(--error); }
+.task-priority.medium { background: var(--warning); }
+.task-priority.low { background: var(--info); }
+.task-info { flex: 1; }
+.task-title { font-weight: 600; font-size: 0.875rem; }
+.task-due { display: flex; align-items: center; gap: 4px; color: var(--text-muted); font-size: 0.78rem; margin-top: 2px; }
+.quick-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.quick-action-card {
+  display: flex; align-items: center; gap: 12px; padding: 16px;
+  background: var(--bg-secondary); border: 1px solid var(--border);
+  border-radius: var(--radius-md); font-weight: 600; font-size: 0.875rem;
+  transition: var(--transition); color: var(--text-primary);
+}
+.quick-action-card:hover { background: var(--bg-card-hover); transform: translateY(-2px); box-shadow: var(--shadow-sm); }
+.quick-action-icon { width: 40px; height: 40px; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+@media (max-width: 768px) { .countdown-banner { flex-direction: column; gap: 16px; } }

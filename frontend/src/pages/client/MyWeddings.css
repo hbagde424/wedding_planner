@@ -1,0 +1,33 @@
+.my-weddings { display: flex; flex-direction: column; gap: 28px; }
+.my-weddings__header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 16px; }
+.my-weddings__header h1 { font-size: 1.75rem; }
+.weddings-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; }
+/* Wedding Card */
+.wedding-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-xl); overflow: hidden; transition: var(--transition); }
+.wedding-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+.wedding-card__cover { position: relative; height: 180px; cursor: pointer; overflow: hidden; }
+.wedding-card__cover img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
+.wedding-card:hover .wedding-card__cover img { transform: scale(1.05); }
+.wedding-card__cover-placeholder { width: 100%; height: 100%; background: var(--gradient-primary); display: flex; align-items: center; justify-content: center; }
+.wedding-card__cover-overlay { position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 50%, rgba(0,0,0,0.5)); }
+.wedding-card__status-wrap { position: absolute; top: 12px; left: 12px; }
+.wedding-card__menu-wrap { position: absolute; top: 8px; right: 8px; }
+.wedding-card__menu-btn { background: rgba(0,0,0,0.5); border: none; color: white; width: 32px; height: 32px; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; backdrop-filter: blur(8px); }
+.wedding-card__dropdown { position: absolute; top: 36px; right: 0; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 6px; min-width: 140px; box-shadow: var(--shadow-lg); z-index: 10; }
+.wedding-card__dropdown-item { display: flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 6px; font-size: 0.875rem; color: var(--text-primary); cursor: pointer; border: none; background: none; width: 100%; transition: var(--transition); }
+.wedding-card__dropdown-item:hover { background: var(--bg-card-hover); }
+.wedding-card__dropdown-item.danger { color: var(--error); }
+.wedding-card__body { padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+.wedding-card__title { font-size: 1.05rem; font-weight: 700; cursor: pointer; }
+.wedding-card__title:hover { color: var(--primary); }
+.wedding-card__meta { display: flex; gap: 12px; flex-wrap: wrap; }
+.wedding-card__meta span { display: flex; align-items: center; gap: 4px; font-size: 0.8rem; color: var(--text-muted); }
+.wedding-card__stats { display: flex; gap: 16px; }
+.wc-stat { display: flex; align-items: center; gap: 6px; font-size: 0.85rem; color: var(--text-secondary); }
+.wc-stat svg { color: var(--primary); }
+.wedding-card__budget { margin-top: 4px; }
+/* New Card */
+.wedding-card--new { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; border: 2px dashed var(--border); background: transparent; min-height: 340px; cursor: pointer; color: var(--text-muted); transition: var(--transition); text-decoration: none; }
+.wedding-card--new:hover { border-color: var(--primary); color: var(--primary); background: rgba(225,29,72,0.04); }
+.new-card-icon { font-size: 2rem; }
+@media (max-width: 768px) { .weddings-grid { grid-template-columns: 1fr; } }

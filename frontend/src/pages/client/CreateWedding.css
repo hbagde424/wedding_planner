@@ -1,0 +1,26 @@
+.create-wedding { max-width: 680px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px; }
+.create-wedding__header { text-align: center; }
+.create-wedding__logo-icon { font-size: 2.5rem; color: var(--primary); margin-bottom: 8px; }
+.create-wedding__header h1 { font-size: 2rem; margin-bottom: 6px; }
+.create-wedding__header p { color: var(--text-muted); }
+/* Steps */
+.create-wedding__steps { display: flex; justify-content: center; gap: 0; }
+.cw-step { display: flex; flex-direction: column; align-items: center; gap: 6px; position: relative; flex: 1; max-width: 140px; }
+.cw-step + .cw-step::before { content: ''; position: absolute; top: 18px; right: 50%; left: -50%; height: 2px; background: var(--border); z-index: 0; }
+.cw-step.active + .cw-step::before { background: var(--gradient-primary); }
+.cw-step__circle { width: 36px; height: 36px; border-radius: 50%; background: var(--bg-card); border: 2px solid var(--border); display: flex; align-items: center; justify-content: center; font-size: 0.95rem; z-index: 1; transition: var(--transition); }
+.cw-step.active .cw-step__circle { background: var(--gradient-primary); border-color: transparent; color: white; }
+.cw-step__label { font-size: 0.72rem; color: var(--text-muted); text-align: center; font-weight: 600; }
+.cw-step.active .cw-step__label { color: var(--primary); }
+/* Form */
+.create-wedding__form { display: flex; flex-direction: column; gap: 20px; padding: 32px; }
+.cw-step-content { display: flex; flex-direction: column; gap: 4px; }
+.cw-step-content h2 { font-size: 1.4rem; margin-bottom: 4px; }
+.cw-step-desc { color: var(--text-muted); margin-bottom: 20px; }
+.budget-breakdown-preview { background: var(--bg-secondary); border-radius: var(--radius-md); padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+.budget-row { display: flex; justify-content: space-between; align-items: center; padding: 4px 0; }
+.style-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+.style-option { padding: 8px 16px; border: 2px solid var(--border); border-radius: var(--radius-full); font-size: 0.85rem; cursor: pointer; transition: var(--transition); font-weight: 600; color: var(--text-secondary); }
+.style-option.selected { border-color: var(--primary); color: var(--primary); background: rgba(225,29,72,0.08); }
+.style-option:hover:not(.selected) { border-color: var(--border-hover); color: var(--text-primary); }
+.cw-nav { display: flex; align-items: center; gap: 12px; margin-top: 8px; padding-top: 24px; border-top: 1px solid var(--border); }

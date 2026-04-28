@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Task Reminder — WedPerfect</title></head>
+<body style="margin:0;padding:0;background:#f8f4f0;font-family:Georgia,serif;">
+  <div style="max-width:620px;margin:0 auto;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,0.08);">
+    <div style="background:linear-gradient(135deg,#7c3aed,#4f46e5);padding:40px;text-align:center;">
+      <div style="font-size:48px;">📝</div>
+      <h1 style="color:#fff;font-size:26px;margin:12px 0 6px;">Wedding Task Reminder</h1>
+      <p style="color:rgba(255,255,255,0.85);margin:0;font-size:14px;">{{weddingTitle}} — {{daysLeft}} days to go!</p>
+    </div>
+    <div style="padding:40px;">
+      <p style="font-size:16px;color:#333;">Dear <strong>{{clientName}}</strong>,</p>
+      <p style="color:#555;line-height:1.7;">Here are your upcoming wedding tasks that need your attention:</p>
+      {{tasksList}}
+      <div style="text-align:center;margin-top:28px;">
+        <a href="{{tasksUrl}}" style="background:linear-gradient(135deg,#7c3aed,#4f46e5);color:#fff;text-decoration:none;padding:14px 36px;border-radius:50px;font-size:16px;font-weight:bold;display:inline-block;">View All Tasks</a>
+      </div>
+    </div>
+    <div style="background:#f8f4f0;text-align:center;padding:24px;">
+      <p style="color:#999;font-size:12px;">© {{year}} WedPerfect. All rights reserved.</p>
+    </div>
+  </div>
+</body>
+</html>
