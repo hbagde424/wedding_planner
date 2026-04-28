@@ -208,3 +208,13 @@ All other services (Cloudinary, Stripe, Twilio, Redis) degrade gracefully with c
 ## 📞 Support
 
 Built with ❤️ using the MERN stack.
+
+---
+
+## 📖 Technical Documentation
+
+For detailed architecture and data flows, please refer to:
+- [ER Diagram & Relationships](docs/architecture/ER_DIAGRAM.md)
+- [Data Flow Diagrams (DFD)](docs/architecture/DATA_FLOW.md)
+- [Indexing & Caching Strategy](docs/architecture/STRATEGY.md)
+- [API Flow Examples](docs/api/FLOW_EXAMPLES.md)
